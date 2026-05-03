@@ -1,0 +1,5 @@
+networkx
+scikit-learn
+streamlit
+pandas
+pytest
